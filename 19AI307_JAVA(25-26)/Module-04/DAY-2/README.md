@@ -72,4 +72,4 @@ public class NullCheck
 
 
 ## RESULT:
-Thus, the program demonstrates that calling .toString() on a null object causes a NullPointerException, and the exception can be prevented using a tr
+Thus, the program demonstrates that calling .toString() on a null object causes a NullPointerException, and the exception can be prevented using a tree
